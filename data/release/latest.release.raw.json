@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 855,
       "digest": null,
-      "download_count": 57578,
+      "download_count": 58071,
       "created_at": "2024-03-30T03:08:41Z",
       "updated_at": "2024-03-30T03:08:41Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1370112,
       "digest": null,
-      "download_count": 220407,
+      "download_count": 221894,
       "created_at": "2024-03-30T03:08:41Z",
       "updated_at": "2024-03-30T03:08:41Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.aarch64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1279284,
       "digest": null,
-      "download_count": 9375,
+      "download_count": 9380,
       "created_at": "2024-03-30T03:08:40Z",
       "updated_at": "2024-03-30T03:08:40Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.arm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1271096,
       "digest": null,
-      "download_count": 12415,
+      "download_count": 12428,
       "created_at": "2024-03-30T03:08:40Z",
       "updated_at": "2024-03-30T03:08:40Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.armhf"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1496008,
       "digest": null,
-      "download_count": 10743,
+      "download_count": 10765,
       "created_at": "2024-03-30T03:08:39Z",
       "updated_at": "2024-03-30T03:08:40Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.i686"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1620732,
       "digest": null,
-      "download_count": 13024,
+      "download_count": 13030,
       "created_at": "2024-03-30T03:08:39Z",
       "updated_at": "2024-03-30T03:08:39Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.mips"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1563784,
       "digest": null,
-      "download_count": 709,
+      "download_count": 715,
       "created_at": "2024-03-30T03:08:39Z",
       "updated_at": "2024-03-30T03:08:39Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.mips64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1567880,
       "digest": null,
-      "download_count": 300,
+      "download_count": 303,
       "created_at": "2024-03-30T03:08:38Z",
       "updated_at": "2024-03-30T03:08:38Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.mips64el"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1624828,
       "digest": null,
-      "download_count": 453,
+      "download_count": 456,
       "created_at": "2024-03-30T03:08:38Z",
       "updated_at": "2024-03-30T03:08:38Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.mipsel"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1537936,
       "digest": null,
-      "download_count": 315,
+      "download_count": 318,
       "created_at": "2024-03-30T03:08:37Z",
       "updated_at": "2024-03-30T03:08:37Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.s390x"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1409024,
       "digest": null,
-      "download_count": 35659,
+      "download_count": 35779,
       "created_at": "2024-03-30T03:08:37Z",
       "updated_at": "2024-03-30T03:08:37Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.win32.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1362040,
       "digest": null,
-      "download_count": 2651347,
+      "download_count": 2664045,
       "created_at": "2024-03-30T03:08:36Z",
       "updated_at": "2024-03-30T03:08:37Z",
       "browser_download_url": "https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.x86_64"
@@ -474,13 +474,13 @@
   "body": "This release fixes version detection when not building from git repo (#1339), you don't need to update if you don't mind it.\r\n\r\n# Changelog\r\n\r\n- Bump to 1.7.7 (40e79c706be14029b391f369bee6613c31667abb)\r\n- cmake: add static version back (62f44f827a4f21c7601b56d109acc2b96a8cd16b)\r\n\r\nThe release action now checks the version bump, it will fail if I forget to bump version in `CMakeLists.txt`.",
   "reactions": {
     "url": "https://api.github.com/repos/tsl0922/ttyd/releases/149074217/reactions",
-    "total_count": 15,
+    "total_count": 16,
     "+1": 7,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 7,
+    "heart": 8,
     "rocket": 1,
     "eyes": 0
   }
