@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,750 · **Forks**: 1,242 · **Open issues**: 644 · **Contributors**: 65
+- **Stars**: 12,754 · **Forks**: 1,242 · **Open issues**: 644 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 18 | 0 | 3 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 26 | 0 | 9 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 28 | 2 | 12 | 0 |
-| last180d | 2026-06-25 | 0 | 1 | 35 | 4 | 16 | 2 |
-| 360d | 2025-12-27 | 0 | 4 | 61 | 10 | 30 | 14 |
-| last720d | 2025-01-01 | 0 | 5 | 69 | 43 | 51 | 19 |
+| 30d | 2026-11-23 | 0 | 0 | 18 | 0 | 3 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 26 | 0 | 9 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 28 | 2 | 12 | 0 |
+| last180d | 2026-06-26 | 0 | 1 | 35 | 4 | 16 | 2 |
+| 360d | 2025-12-28 | 0 | 4 | 61 | 10 | 30 | 14 |
+| last720d | 2025-01-02 | 0 | 5 | 69 | 43 | 51 | 19 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for ttyd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:17:19Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:26:44Z._
